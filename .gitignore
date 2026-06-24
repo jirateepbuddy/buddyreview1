@@ -1,11 +1,15 @@
 .DS_Store
 .env
 .env*.local
-.next
 node_modules
+.next
+.next*
 coverage
 playwright-report
 test-results
 dist
 pnpm-debug.log*
 *.tsbuildinfo
+
+# Keep large brand source assets local.
+01 Corporate Identity/
